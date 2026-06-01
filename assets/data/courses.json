@@ -1,0 +1,26 @@
+[
+  {
+    "trade": "Fitter",
+    "units": "2+2+2=6",
+    "seats": "42+42+42=126",
+    "duration": "2 years",
+    "eligibility": "10th Pass with Maths & Science",
+    "fees": "Rs. 18000/year"
+  },
+  {
+    "trade": "Electrician",
+    "units": "2+2+2=6",
+    "seats": "42+42+42=126",
+    "duration": "2 years",
+    "eligibility": "10th Pass with Maths & Science",
+    "fees": "Rs. 18000/year"
+  },
+  {
+    "trade": "COPA",
+    "units": "1+1=2",
+    "seats": "26+26=52",
+    "duration": "1 year",
+    "eligibility": "10th Pass",
+    "fees": "Rs. 15400/year"
+  }
+]

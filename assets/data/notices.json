@@ -1,0 +1,12 @@
+[
+  {
+    "title": "Admissions enquiry open",
+    "date": "Update this date",
+    "text": "Use assets/data/notices.json to publish the latest admission, exam and institute notices."
+  },
+  {
+    "title": "Result and placement records",
+    "date": "Update this date",
+    "text": "Static pages are ready. Replace sample data in JSON files when official records are available."
+  }
+]
